@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahfouz Sabry | Oracle SCM, Manufacturing & eAM</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000000;--ink:#e9eef7;--gold:#b3122e;--line:#3d1a20}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 1rem/1.7 Sora,system-ui,sans-serif}
+section,header{max-width:960px;margin:auto;padding:72px 22px}
+header{min-height:90vh;display:grid;align-content:center;justify-items:start}
+#photo{width:130px;height:130px;border-radius:50%;border:3px solid var(--gold);display:grid;place-items:center;font:800 2.5rem Sora,sans-serif;color:var(--gold);background:center/cover;animation:ring 3s infinite}
+h1{font-size:clamp(3rem,11vw,7rem);line-height:1;margin:28px 0 16px;font-weight:800;background:linear-gradient(100deg,#fff 35%,var(--gold),#fff 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+h2{font-size:2rem;margin:0 0 24px}
+header p{font-size:1.2rem;max-width:34ch}
+a.btn{display:inline-block;background:var(--gold);color:var(--bg);padding:12px 26px;border-radius:40px;font-weight:600;text-decoration:none;margin-top:16px}
+.flow{display:flex;flex-wrap:wrap;gap:10px}
+.flow button{flex:1 1 140px;padding:18px 10px;background:none;color:var(--ink);border:1px solid var(--line);border-bottom:4px solid var(--line);font:600 .95rem Sora,sans-serif;cursor:pointer;transition:.25s}
+.flow button:hover,.flow button[aria-pressed=true]{border-color:var(--gold);color:var(--gold);transform:translateY(-6px)}
+#info{font-size:1.25rem;color:var(--gold);min-height:4em}
+.card{border-left:4px solid var(--gold);padding:4px 22px;margin-bottom:28px}
+.card h3{margin:0}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.on{opacity:1;transform:none}
+@keyframes shine{to{background-position:-250% 0}}
+@keyframes ring{50%{box-shadow:0 0 0 14px #b3122e22}}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+header{max-width:1200px;grid-template-columns:1.3fr 1fr;align-items:center;gap:30px}
+.orbit{aspect-ratio:1;width:100%;max-width:420px;border:1px solid var(--line);border-radius:50%;position:relative;justify-self:center;animation:turn 30s linear infinite;box-shadow:0 0 90px #b3122e33,inset 0 0 90px #b0001e55}
+.orbit span{position:absolute;translate:-50% -50%;animation:turn 30s linear infinite reverse;background:var(--bg);border:1px solid var(--gold);border-radius:30px;padding:6px 14px;font-weight:600;font-size:.85rem}
+.orbit b{position:absolute;inset:28%;border-radius:50%;display:grid;place-items:center;font-size:2.2rem;color:var(--bg);background:radial-gradient(circle,#e0304a,var(--gold));animation:turn 30s linear infinite reverse,pulse 3s ease-in-out infinite}
+.band{overflow:hidden;background:var(--gold);color:var(--bg);font:800 1.8rem Sora,sans-serif;white-space:nowrap;rotate:-2deg;scale:1.03;padding:10px 0}
+.band div{display:inline-block;animation:slide 20s linear infinite}
+h2{font-size:clamp(2rem,6vw,3.6rem);font-weight:800}
+.card{border:1px solid var(--line);border-left:4px solid var(--gold);padding:24px;background:#1c080ccc;border-radius:14px;backdrop-filter:blur(8px);transition:transform .15s,box-shadow .3s}
+.card:hover{box-shadow:0 20px 50px #b3122e33}
+@keyframes turn{to{rotate:360deg}}
+@keyframes pulse{50%{box-shadow:0 0 60px var(--gold)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (max-width:700px){header{grid-template-columns:1fr}.orbit{max-width:300px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.band,a.btn,.orbit b{color:#fff}
+.flow button:hover,.flow button[aria-pressed=true],#info{color:#f0556c}
+#photo{width:min(320px,75vw);height:auto;aspect-ratio:1;border-radius:28px}
+</style>
+</head>
+<body>
+<canvas id="net"></canvas>
+<header>
+<div>
+  <div id="photo">MS</div>
+  <h1>Mahfouz Sabry</h1>
+  <p>Senior Oracle consultant in Supply Chain Management, Manufacturing and Enterprise Asset Management.</p>
+  <a class="btn" href="#contact">Get in touch</a>
+</div>
+<div class="orbit" aria-hidden="true"><b>SCM</b><span style="left:50%;top:0%">Procurement</span><span style="left:93%;top:25%">Inventory</span><span style="left:93%;top:75%">Manufacturing</span><span style="left:50%;top:100%">Quality</span><span style="left:7%;top:75%">Maintenance</span><span style="left:7%;top:25%">Orders</span></div>
+</header>
+<div class="band" aria-hidden="true"><div>ORACLE SCM ✦ MANUFACTURING ✦ eAM ✦ PROCUREMENT ✦ INVENTORY ✦ ORACLE SCM ✦ MANUFACTURING ✦ eAM ✦ PROCUREMENT ✦ INVENTORY ✦ ORACLE SCM ✦ MANUFACTURING ✦ eAM ✦ PROCUREMENT ✦ INVENTORY ✦ ORACLE SCM ✦ MANUFACTURING ✦ eAM ✦ PROCUREMENT ✦ INVENTORY ✦ ORACLE SCM ✦ MANUFACTURING ✦ eAM ✦ PROCUREMENT ✦ INVENTORY ✦ ORACLE SCM ✦ MANUFACTURING ✦ eAM ✦ PROCUREMENT ✦ INVENTORY ✦ </div></div>
+
+<section class="reveal">
+  <h2>About</h2>
+  <img src="photo2.jpg" alt="Mahfouz Sabry" style="width:100%;max-width:520px;border-radius:28px;display:block;margin-bottom:24px">
+  <p>An experienced Oracle SCM, Manufacturing and eAM professional, looking for challenging, leading roles where that experience benefits the business and keeps growing.</p>
+</section>
+
+<section class="reveal">
+  <h2>Across the supply chain</h2>
+  <div class="flow" id="flow"></div>
+  <p id="info" aria-live="polite"></p>
+</section>
+
+<section class="reveal">
+  <h2>Experience</h2>
+  <div class="card"><h3>Senior Oracle SCM, MFG and eAM</h3><p>TRUEMEGA Technology Solutions, Egypt</p></div>
+  <div class="card"><h3>Oracle Cloud for plastic manufacturing</h3><p>Project in Egypt covering inventory, landed cost, cost management, procurement, order management, manufacturing, quality, maintenance and supply planning.</p></div>
+</section>
+
+<section class="reveal">
+  <h2>Certification</h2>
+  <div class="card"><h3>Oracle Procurement Cloud</h3><p>Certified Implementation Specialist</p></div>
+</section>
+
+<section class="reveal" id="contact">
+  <h2>Let’s talk about your project</h2>
+  <a class="btn" id="linkedin" href="https://www.linkedin.com/search/results/people/?keywords=Mahfouz%20Sabry" target="_blank" rel="noopener">Find me on LinkedIn</a>
+</section>
+
+<script>
+const areas = {
+  Procurement: "Sourcing and buying: from the request to the supplier’s delivery.",
+  Inventory: "Knowing what is in stock, where it is and what it costs.",
+  Manufacturing: "Planning and running production orders on the shop floor.",
+  Quality: "Inspections and controls that catch problems early.",
+  Maintenance: "Keeping assets and equipment working with eAM.",
+  Orders: "Taking customer orders through to fulfilment."
+};
+const flow = document.getElementById("flow"), info = document.getElementById("info");
+for (const name in areas) {
+  const b = document.createElement("button");
+  b.textContent = name;
+  b.onclick = () => {
+    flow.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    info.textContent = areas[name];
+  };
+  flow.append(b);
+}
+flow.firstChild.click();
+
+const io = new IntersectionObserver(list => list.forEach(e => e.isIntersecting && e.target.classList.add("on")), { threshold: .1 });
+document.querySelectorAll(".reveal").forEach(s => io.observe(s));
+
+// لو رفعت صورة اسمها photo.jpg جنب الملف هتظهر هنا
+const img = new Image(), photo = document.getElementById("photo");
+img.onload = () => { photo.textContent = ""; photo.style.backgroundImage = "url(photo.jpg)"; };
+img.src = "photo.jpg";
+
+const cv = document.getElementById("net"), c = cv.getContext("2d"), mouse = { x: -999, y: -999 };
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const size = () => { cv.width = innerWidth; cv.height = innerHeight; };
+size(); addEventListener("resize", size);
+addEventListener("pointermove", e => { mouse.x = e.clientX; mouse.y = e.clientY; });
+const dots = Array.from({ length: innerWidth < 700 ? 35 : 80 }, () => ({ x: Math.random() * innerWidth, y: Math.random() * innerHeight, vx: Math.random() - .5, vy: Math.random() - .5 }));
+function draw() {
+  c.clearRect(0, 0, cv.width, cv.height);
+  dots.forEach((d, i) => {
+    d.x = (d.x + d.vx + cv.width) % cv.width; d.y = (d.y + d.vy + cv.height) % cv.height;
+    c.fillStyle = "#b3122e"; c.fillRect(d.x, d.y, 2, 2);
+    for (const o of [...dots.slice(i + 1), mouse]) {
+      const far = Math.hypot(d.x - o.x, d.y - o.y);
+      if (far < 140) { c.strokeStyle = `rgba(179,18,46,${(1 - far / 140) * .45})`; c.beginPath(); c.moveTo(d.x, d.y); c.lineTo(o.x, o.y); c.stroke(); }
+    }
+  });
+  if (!still) requestAnimationFrame(draw);
+}
+draw();
+document.querySelectorAll(".card").forEach(k => {
+  k.onpointermove = e => { const r = k.getBoundingClientRect(); k.style.transform = `perspective(700px) rotateY(${((e.clientX - r.left) / r.width - .5) * 8}deg) rotateX(${(.5 - (e.clientY - r.top) / r.height) * 8}deg)`; };
+  k.onpointerleave = () => k.style.transform = "";
+});
+</script>
+</body>
+</html>
